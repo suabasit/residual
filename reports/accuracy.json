@@ -1,0 +1,50 @@
+{
+  "data": "synthetic: 5 students x 7 months (an 8th, the first, only provides history), seed-controlled",
+  "calibration_factor": 1.17,
+  "by_cutoff_day": [
+    {
+      "cutoff_day": 5,
+      "months": 35,
+      "model_MAE": 4296.9,
+      "naive_MAE": 53307.4,
+      "model_MAPE_%": 11.7,
+      "naive_MAPE_%": 147.4,
+      "bill_aware_MAPE_%": 24.7,
+      "last3_MAPE_%": 12.5,
+      "range_coverage_%": 85.7
+    },
+    {
+      "cutoff_day": 10,
+      "months": 35,
+      "model_MAE": 3264.5,
+      "naive_MAE": 20709.6,
+      "model_MAPE_%": 9.0,
+      "naive_MAPE_%": 56.6,
+      "bill_aware_MAPE_%": 14.3,
+      "last3_MAPE_%": 12.5,
+      "range_coverage_%": 94.3
+    },
+    {
+      "cutoff_day": 15,
+      "months": 35,
+      "model_MAE": 3171.6,
+      "naive_MAE": 11411.9,
+      "model_MAPE_%": 8.6,
+      "naive_MAPE_%": 31.2,
+      "bill_aware_MAPE_%": 10.9,
+      "last3_MAPE_%": 12.5,
+      "range_coverage_%": 82.9
+    },
+    {
+      "cutoff_day": 20,
+      "months": 35,
+      "model_MAE": 2832.0,
+      "naive_MAE": 5911.7,
+      "model_MAPE_%": 7.7,
+      "naive_MAPE_%": 16.4,
+      "bill_aware_MAPE_%": 8.3,
+      "last3_MAPE_%": 12.5,
+      "range_coverage_%": 74.3
+    }
+  ]
+}

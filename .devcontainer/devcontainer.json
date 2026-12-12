@@ -1,0 +1,10 @@
+{
+  "name": "Residual",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install --user -r requirements-dev.txt",
+  "postAttachCommand": "RESIDUAL_DEMO=1 streamlit run app.py --server.enableCORS false --server.enableXsrfProtection false",
+  "forwardPorts": [8501],
+  "portsAttributes": { "8501": { "label": "Residual app", "onAutoForward": "openPreview" } },
+  "customizations": { "codespaces": { "openFiles": ["README.md"] },
+                      "vscode": { "extensions": ["ms-python.python"] } }
+}
