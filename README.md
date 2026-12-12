@@ -8,7 +8,7 @@ A money predictor for students: it tells you whether your allowance will last th
 
 *In least squares, the residual is what's left after the best fit. In a student's month, it's what's left in your wallet. This app predicts the second using the first.*
 
-[![Live demo](https://img.shields.io/badge/Live_demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://residual-suabasit.streamlit.app)
+[![Live demo](https://img.shields.io/badge/Live_demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://residual.streamlit.app)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/suabasit/residual?quickstart=1)
 [![tests](https://github.com/suabasit/residual/actions/workflows/tests.yml/badge.svg)](https://github.com/suabasit/residual/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -108,7 +108,7 @@ No library solver is used for any of this. NumPy only supplies array arithmetic 
 
 | Option | |
 |---|---|
-| 🌐 **[Live demo](https://residual-suabasit.streamlit.app)** | Runs on 6 months of sample student data; nothing is saved |
+| 🌐 **[Live demo](https://residual.streamlit.app)** | Runs on 6 months of sample student data; nothing is saved |
 | ☁️ **[Open in Codespaces](https://codespaces.new/suabasit/residual?quickstart=1)** | A cloud VS Code with the app running on port 8501 |
 | 💻 **Run it on your computer (keeps your data)** | See below |
 
